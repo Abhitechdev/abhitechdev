@@ -24,10 +24,13 @@ For my M.Tech dissertation, I combined XLNet features with a CNN that uses FastT
 
 ### [Abhimart](https://github.com/Abhitechdev/abhi-mart)
 
-I published Abhimart on GamePix. I built the [playable supermarket simulation](https://abhitechdev.github.io/abhi-mart/) with JavaScript and Three.js. Players can switch between ten markets, hire staff and resume from a locally saved game.
+I published [Abhimart on GamePix](https://www.gamepix.com/play/abhimart). I built the [playable supermarket simulation](https://abhitechdev.github.io/abhi-mart/) with JavaScript and Three.js. Players can switch between ten markets, hire staff and resume from a locally saved game.
 
-## Tools I use
+## Technical skills
 
-- **Applications** — Python, TypeScript, JavaScript, React, Next.js, FastAPI, Flask
-- **Data and ML** — MySQL, Supabase, NLP, Transformers, LLM integration
-- **Development** — Git, GitHub Actions, Vercel
+- **Programming** — Python, JavaScript, TypeScript
+- **AI & ML** — TensorFlow, Transformers, NLP, LLM Integration, SHAP
+- **Frontend** — React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend** — FastAPI, Flask, REST APIs
+- **Databases** — MySQL, Supabase
+- **Developer Tools** — Git, GitHub, GitHub Actions, Vercel
