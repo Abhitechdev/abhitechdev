@@ -20,15 +20,14 @@ I built a meeting assistant using Next.js, FastAPI and Supabase. It turns record
 
 ### [Fake news detection](https://abhishek-p-dev.vercel.app/#news)
 
-For my M.Tech dissertation, I combined XLNet features with a CNN that uses FastText vectors. I investigated which words changed the classifier’s prediction. The dissertation reports 784 correct classifications across 800 test samples. The linked study notes explain the evaluation limits.
+For my M.Tech dissertation, I combined XLNet features with a CNN that uses FastText vectors. The dissertation covers SHAP, and the Flask app measures each word’s impact by removing it. The dissertation reports 784 correct classifications across 800 test samples. The linked study notes explain the evaluation limits.
 
-### [Abhi Mart](https://github.com/Abhitechdev/abhi-mart)
+### [Abhimart](https://github.com/Abhitechdev/abhi-mart)
 
-I built a [playable supermarket simulation](https://abhitechdev.github.io/abhi-mart/) with JavaScript and Three.js. Players can switch between ten markets, hire staff and resume from a locally saved game.
+I published Abhimart on GamePix. I built the [playable supermarket simulation](https://abhitechdev.github.io/abhi-mart/) with JavaScript and Three.js. Players can switch between ten markets, hire staff and resume from a locally saved game.
 
 ## Tools I use
 
 - **Applications** — Python, TypeScript, JavaScript, React, Next.js, FastAPI, Flask
-- **Data and ML** — PostgreSQL, MySQL, Supabase, PyTorch, TensorFlow, Transformers
+- **Data and ML** — MySQL, Supabase, NLP, Transformers, LLM integration
 - **Development** — Git, GitHub Actions, Vercel
-
