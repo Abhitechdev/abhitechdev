@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="name desc">
+<title id="name">Abhishek P · AI &amp; full-stack developer</title>
+<desc id="desc">I build AI apps, test APIs and make 3D games. An orange wireframe torus turns beside my name.</desc>
+<style>
+@keyframes wave {0%,100%{transform:rotate(-32deg) scaleX(.86)}50%{transform:rotate(38deg) scaleX(1.08)}}
+.loop {animation:wave 10s ease-in-out infinite}
+@keyframes turn {to{transform:rotate(360deg)}}
+.spin {animation:turn 32s linear infinite}
+@keyframes reveal {0%,29%{opacity:1}33%,96%{opacity:0}100%{opacity:1}}
+.phrase {opacity:0;animation:reveal 12s infinite}
+.first {opacity:1}
+@keyframes blink {50%{opacity:0}}
+.caret {animation:blink 1.2s steps(1) infinite}
+@media (prefers-reduced-motion: reduce) {.loop,.spin,.phrase,.caret {animation:none} .first {opacity:1}}
+</style>
+<rect width="1000" height="320" rx="20" fill="#101419"/>
+<rect x="52" y="57" width="15" height="15" fill="#ff6b21"/>
+<text x="83" y="73" fill="#dde2e7" font-family="Consolas,monospace" font-size="27" letter-spacing="1.6">AI &amp; FULL-STACK DEVELOPER</text>
+<g fill="#fbfbf8"><path d="M63.3 178H48.6L72.4 109.6H89.9L113.6 178H98.9L81.4 124.7H80.8ZM62.9 151.1H99.3V161.9H62.9ZM144.9 178.9Q140.7 178.9 137.8 177.4Q134.9 176 133.1 173.9Q131.3 171.8 130.3 169.8H129.6V178H116.4V109.6H129.8V135.3H130.3Q131.2 133.3 133 131.1Q134.7 129 137.6 127.5Q140.5 126 144.9 126Q150.7 126 155.4 129Q160.1 132 162.9 137.8Q165.8 143.7 165.8 152.4Q165.8 160.9 163 166.8Q160.3 172.8 155.5 175.8Q150.8 178.9 144.9 178.9ZM140.8 168Q144.5 168 146.9 166Q149.4 164 150.7 160.5Q152 157 152 152.4Q152 147.8 150.7 144.3Q149.5 140.8 147 138.8Q144.5 136.9 140.8 136.9Q137.2 136.9 134.7 138.8Q132.2 140.7 130.9 144.2Q129.6 147.7 129.6 152.4Q129.6 157.1 130.9 160.6Q132.2 164.1 134.7 166.1Q137.2 168 140.8 168ZM183.5 148.2V178H170.1V109.6H183.1V135.7H183.8Q185.6 131.2 189.4 128.6Q193.2 126 199.1 126Q204.4 126 208.4 128.3Q212.4 130.6 214.6 134.9Q216.8 139.3 216.8 145.4V178H203.3V147.7Q203.3 142.8 200.8 140Q198.3 137.3 193.8 137.3Q190.8 137.3 188.5 138.6Q186.2 139.9 184.9 142.3Q183.5 144.8 183.5 148.2ZM223.3 178V126.7H236.7V178ZM230 119.9Q226.9 119.9 224.7 117.9Q222.5 115.8 222.5 112.9Q222.5 110 224.7 108Q226.9 105.9 230 105.9Q233 105.9 235.2 108Q237.4 110 237.4 112.9Q237.4 115.8 235.2 117.9Q233 119.9 230 119.9ZM285 141 272.7 141.9Q272.1 139.4 269.9 137.6Q267.7 135.8 263.8 135.8Q260.3 135.8 258 137.2Q255.7 138.7 255.7 141.1Q255.7 143.1 257.2 144.4Q258.7 145.8 262.4 146.6L271.5 148.4Q278.9 149.9 282.5 153.3Q286.2 156.7 286.2 162.3Q286.2 167.3 283.3 171Q280.4 174.8 275.3 176.9Q270.2 179 263.7 179Q253.7 179 247.8 174.8Q241.9 170.7 240.8 163.5L254 162.6Q254.7 165.8 257.2 167.5Q259.8 169.2 263.7 169.2Q267.6 169.2 270 167.6Q272.4 166 272.4 163.7Q272.4 159.7 265.7 158.2L256.9 156.4Q249.5 154.9 245.8 151.2Q242.2 147.6 242.2 141.9Q242.2 137 244.9 133.4Q247.6 129.9 252.4 128Q257.2 126 263.6 126Q273.1 126 278.5 130.1Q284 134.1 285 141ZM303.6 148.2V178H290.2V109.6H303.2V135.7H303.9Q305.6 131.2 309.5 128.6Q313.3 126 319.2 126Q324.5 126 328.5 128.3Q332.5 130.6 334.7 134.9Q336.9 139.3 336.9 145.4V178H323.4V147.7Q323.4 142.8 320.9 140Q318.4 137.3 313.9 137.3Q310.9 137.3 308.6 138.6Q306.3 139.9 304.9 142.3Q303.6 144.8 303.6 148.2ZM366.5 179Q358.6 179 353 175.8Q347.3 172.6 344.2 166.6Q341.2 160.7 341.2 152.6Q341.2 144.7 344.2 138.7Q347.3 132.7 352.8 129.4Q358.3 126 365.7 126Q370.7 126 375.1 127.6Q379.4 129.2 382.7 132.4Q386 135.6 387.9 140.5Q389.7 145.4 389.7 152V155.9H346.8V147.3H383.1L376.9 149.7Q376.9 145.6 375.6 142.6Q374.4 139.6 371.9 137.9Q369.5 136.2 365.8 136.2Q362.2 136.2 359.7 137.9Q357.1 139.6 355.8 142.5Q354.5 145.4 354.5 149V155Q354.5 159.4 356 162.5Q357.5 165.5 360.3 167.2Q363 168.8 366.7 168.8Q369.1 168.8 371.1 168.1Q373.1 167.4 374.6 166Q376 164.6 376.7 162.6L389.2 163.7Q388.2 168.3 385.2 171.8Q382.2 175.2 377.4 177.1Q372.7 179 366.5 179ZM406 162.8 406.1 146.6H408.1L425.2 126.7H440.8L418.5 152.3H415.4ZM393.8 178V109.6H407.3V178ZM425.9 178 410.3 155.3 419.3 145.8 441.8 178ZM460.1 178V109.6H486.6Q494.4 109.6 499.8 112.6Q505.3 115.5 508.1 120.7Q511 125.9 511 132.6Q511 139.4 508.1 144.5Q505.2 149.7 499.7 152.6Q494.2 155.5 486.3 155.5H469.2V144.4H484.1Q488.5 144.4 491.3 142.9Q494.1 141.4 495.5 138.8Q496.9 136.1 496.9 132.6Q496.9 129.1 495.5 126.5Q494.1 123.9 491.3 122.4Q488.5 120.9 484.1 120.9H473.8V178Z"/></g>
+<circle cx="519.9" cy="170" r="8" fill="#ff6b21"/>
+<g font-family="Consolas,monospace" font-size="34" fill="#e0e5e9">
+<text x="50" y="254" fill="#ff6b21">&gt;</text>
+<g class="phrase first" style="animation-delay:-0.7s"><text x="89" y="254" textLength="304" lengthAdjust="spacingAndGlyphs">I build AI apps.</text><path class="caret" stroke="#ff6b21" stroke-width="4" d="M399 228v31"/></g>
+<g class="phrase " style="animation-delay:3.3s"><text x="89" y="254" textLength="228" lengthAdjust="spacingAndGlyphs">I test APIs.</text><path class="caret" stroke="#ff6b21" stroke-width="4" d="M323 228v31"/></g>
+<g class="phrase " style="animation-delay:7.3s"><text x="89" y="254" textLength="304" lengthAdjust="spacingAndGlyphs">I make 3D games.</text><path class="caret" stroke="#ff6b21" stroke-width="4" d="M399 228v31"/></g>
+</g>
+<defs><pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#3d4249"/></pattern></defs>
+<rect x="568" y="16" width="409" height="288" fill="url(#points)"/>
+<g transform="translate(775 160) rotate(-24) scale(.93 .586)">
+<g fill="none" stroke="#ff6b21" stroke-width="1.6">
+
+<g transform="rotate(0) translate(122 0)"><ellipse class="loop" style="animation-delay:0.00s" rx="73" ry="99"/></g>
+<g transform="rotate(4.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-0.25s" rx="73" ry="99"/></g>
+<g transform="rotate(9) translate(122 0)"><ellipse class="loop" style="animation-delay:-0.50s" rx="73" ry="99"/></g>
+<g transform="rotate(13.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-0.75s" rx="73" ry="99"/></g>
+<g transform="rotate(18) translate(122 0)"><ellipse class="loop" style="animation-delay:-1.00s" rx="73" ry="99"/></g>
+<g transform="rotate(22.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-1.25s" rx="73" ry="99"/></g>
+<g transform="rotate(27) translate(122 0)"><ellipse class="loop" style="animation-delay:-1.50s" rx="73" ry="99"/></g>
+<g transform="rotate(31.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-1.75s" rx="73" ry="99"/></g>
+<g transform="rotate(36) translate(122 0)"><ellipse class="loop" style="animation-delay:-2.00s" rx="73" ry="99"/></g>
+<g transform="rotate(40.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-2.25s" rx="73" ry="99"/></g>
+<g transform="rotate(45) translate(122 0)"><ellipse class="loop" style="animation-delay:-2.50s" rx="73" ry="99"/></g>
+<g transform="rotate(49.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-2.75s" rx="73" ry="99"/></g>
+<g transform="rotate(54) translate(122 0)"><ellipse class="loop" style="animation-delay:-3.00s" rx="73" ry="99"/></g>
+<g transform="rotate(58.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-3.25s" rx="73" ry="99"/></g>
+<g transform="rotate(63) translate(122 0)"><ellipse class="loop" style="animation-delay:-3.50s" rx="73" ry="99"/></g>
+<g transform="rotate(67.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-3.75s" rx="73" ry="99"/></g>
+<g transform="rotate(72) translate(122 0)"><ellipse class="loop" style="animation-delay:-4.00s" rx="73" ry="99"/></g>
+<g transform="rotate(76.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-4.25s" rx="73" ry="99"/></g>
+<g transform="rotate(81) translate(122 0)"><ellipse class="loop" style="animation-delay:-4.50s" rx="73" ry="99"/></g>
+<g transform="rotate(85.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-4.75s" rx="73" ry="99"/></g>
+<g transform="rotate(90) translate(122 0)"><ellipse class="loop" style="animation-delay:-5.00s" rx="73" ry="99"/></g>
+<g transform="rotate(94.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-5.25s" rx="73" ry="99"/></g>
+<g transform="rotate(99) translate(122 0)"><ellipse class="loop" style="animation-delay:-5.50s" rx="73" ry="99"/></g>
+<g transform="rotate(103.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-5.75s" rx="73" ry="99"/></g>
+<g transform="rotate(108) translate(122 0)"><ellipse class="loop" style="animation-delay:-6.00s" rx="73" ry="99"/></g>
+<g transform="rotate(112.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-6.25s" rx="73" ry="99"/></g>
+<g transform="rotate(117) translate(122 0)"><ellipse class="loop" style="animation-delay:-6.50s" rx="73" ry="99"/></g>
+<g transform="rotate(121.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-6.75s" rx="73" ry="99"/></g>
+<g transform="rotate(126) translate(122 0)"><ellipse class="loop" style="animation-delay:-7.00s" rx="73" ry="99"/></g>
+<g transform="rotate(130.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-7.25s" rx="73" ry="99"/></g>
+<g transform="rotate(135) translate(122 0)"><ellipse class="loop" style="animation-delay:-7.50s" rx="73" ry="99"/></g>
+<g transform="rotate(139.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-7.75s" rx="73" ry="99"/></g>
+<g transform="rotate(144) translate(122 0)"><ellipse class="loop" style="animation-delay:-8.00s" rx="73" ry="99"/></g>
+<g transform="rotate(148.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-8.25s" rx="73" ry="99"/></g>
+<g transform="rotate(153) translate(122 0)"><ellipse class="loop" style="animation-delay:-8.50s" rx="73" ry="99"/></g>
+<g transform="rotate(157.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-8.75s" rx="73" ry="99"/></g>
+<g transform="rotate(162) translate(122 0)"><ellipse class="loop" style="animation-delay:-9.00s" rx="73" ry="99"/></g>
+<g transform="rotate(166.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-9.25s" rx="73" ry="99"/></g>
+<g transform="rotate(171) translate(122 0)"><ellipse class="loop" style="animation-delay:-9.50s" rx="73" ry="99"/></g>
+<g transform="rotate(175.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-9.75s" rx="73" ry="99"/></g>
+<g transform="rotate(180) translate(122 0)"><ellipse class="loop" style="animation-delay:-10.00s" rx="73" ry="99"/></g>
+<g transform="rotate(184.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-10.25s" rx="73" ry="99"/></g>
+<g transform="rotate(189) translate(122 0)"><ellipse class="loop" style="animation-delay:-10.50s" rx="73" ry="99"/></g>
+<g transform="rotate(193.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-10.75s" rx="73" ry="99"/></g>
+<g transform="rotate(198) translate(122 0)"><ellipse class="loop" style="animation-delay:-11.00s" rx="73" ry="99"/></g>
+<g transform="rotate(202.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-11.25s" rx="73" ry="99"/></g>
+<g transform="rotate(207) translate(122 0)"><ellipse class="loop" style="animation-delay:-11.50s" rx="73" ry="99"/></g>
+<g transform="rotate(211.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-11.75s" rx="73" ry="99"/></g>
+<g transform="rotate(216) translate(122 0)"><ellipse class="loop" style="animation-delay:-12.00s" rx="73" ry="99"/></g>
+<g transform="rotate(220.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-12.25s" rx="73" ry="99"/></g>
+<g transform="rotate(225) translate(122 0)"><ellipse class="loop" style="animation-delay:-12.50s" rx="73" ry="99"/></g>
+<g transform="rotate(229.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-12.75s" rx="73" ry="99"/></g>
+<g transform="rotate(234) translate(122 0)"><ellipse class="loop" style="animation-delay:-13.00s" rx="73" ry="99"/></g>
+<g transform="rotate(238.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-13.25s" rx="73" ry="99"/></g>
+<g transform="rotate(243) translate(122 0)"><ellipse class="loop" style="animation-delay:-13.50s" rx="73" ry="99"/></g>
+<g transform="rotate(247.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-13.75s" rx="73" ry="99"/></g>
+<g transform="rotate(252) translate(122 0)"><ellipse class="loop" style="animation-delay:-14.00s" rx="73" ry="99"/></g>
+<g transform="rotate(256.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-14.25s" rx="73" ry="99"/></g>
+<g transform="rotate(261) translate(122 0)"><ellipse class="loop" style="animation-delay:-14.50s" rx="73" ry="99"/></g>
+<g transform="rotate(265.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-14.75s" rx="73" ry="99"/></g>
+<g transform="rotate(270) translate(122 0)"><ellipse class="loop" style="animation-delay:-15.00s" rx="73" ry="99"/></g>
+<g transform="rotate(274.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-15.25s" rx="73" ry="99"/></g>
+<g transform="rotate(279) translate(122 0)"><ellipse class="loop" style="animation-delay:-15.50s" rx="73" ry="99"/></g>
+<g transform="rotate(283.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-15.75s" rx="73" ry="99"/></g>
+<g transform="rotate(288) translate(122 0)"><ellipse class="loop" style="animation-delay:-16.00s" rx="73" ry="99"/></g>
+<g transform="rotate(292.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-16.25s" rx="73" ry="99"/></g>
+<g transform="rotate(297) translate(122 0)"><ellipse class="loop" style="animation-delay:-16.50s" rx="73" ry="99"/></g>
+<g transform="rotate(301.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-16.75s" rx="73" ry="99"/></g>
+<g transform="rotate(306) translate(122 0)"><ellipse class="loop" style="animation-delay:-17.00s" rx="73" ry="99"/></g>
+<g transform="rotate(310.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-17.25s" rx="73" ry="99"/></g>
+<g transform="rotate(315) translate(122 0)"><ellipse class="loop" style="animation-delay:-17.50s" rx="73" ry="99"/></g>
+<g transform="rotate(319.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-17.75s" rx="73" ry="99"/></g>
+<g transform="rotate(324) translate(122 0)"><ellipse class="loop" style="animation-delay:-18.00s" rx="73" ry="99"/></g>
+<g transform="rotate(328.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-18.25s" rx="73" ry="99"/></g>
+<g transform="rotate(333) translate(122 0)"><ellipse class="loop" style="animation-delay:-18.50s" rx="73" ry="99"/></g>
+<g transform="rotate(337.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-18.75s" rx="73" ry="99"/></g>
+<g transform="rotate(342) translate(122 0)"><ellipse class="loop" style="animation-delay:-19.00s" rx="73" ry="99"/></g>
+<g transform="rotate(346.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-19.25s" rx="73" ry="99"/></g>
+<g transform="rotate(351) translate(122 0)"><ellipse class="loop" style="animation-delay:-19.50s" rx="73" ry="99"/></g>
+<g transform="rotate(355.5) translate(122 0)"><ellipse class="loop" style="animation-delay:-19.75s" rx="73" ry="99"/></g>
+</g>
+<ellipse rx="224" ry="211" fill="none" stroke="#f8f6f0" stroke-opacity=".5" stroke-width="1.1" stroke-dasharray="2 7"/>
+<g transform="scale(1 .942)"><g class="spin" fill="#fffaf4"><circle cx="224" r="7" transform="scale(1 1.4)"/><circle cx="-224" r="4" transform="scale(1 1.4)"/></g></g>
+</g></svg>
