@@ -48,6 +48,10 @@
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="./arcade/still/activity.svg"><img width="100%" src="./arcade/activity.svg" alt="Animated 3D map of my public GitHub contribution levels, refreshed daily with GitHub Actions."></picture>
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./arcade/still/snake.svg"><img width="100%" src="./arcade/snake.svg" alt="A pink snake collects the purple squares on my GitHub contribution calendar."></picture>
+
+<p align="center"><sub>Both charts update daily from my GitHub contributions.</sub></p>
+
 <h2 align="center">Contact</h2>
 
 <a href="mailto:abhishek012098@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./arcade/still/contact.svg"><img width="100%" src="./arcade/contact.svg" alt="Email Abhishek P · Open to AI operations and product support roles"></picture></a>

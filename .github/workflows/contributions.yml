@@ -1,4 +1,4 @@
-name: Daily contribution city
+name: Daily contribution city and snake
 
 on:
   schedule:
@@ -9,6 +9,8 @@ on:
     paths:
       - '.github/workflows/contributions.yml'
       - 'scripts/contributions.py'
+      - 'scripts/snake.py'
+      - 'scripts/test_snake.py'
 
 permissions:
   contents: write
@@ -24,16 +26,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test snake paths and frames
+        run: python3 scripts/test_snake.py
       - name: Render public contribution calendar
         run: python3 scripts/contributions.py
       - name: Publish changed charts
         run: |
-          git add -- arcade/activity.svg arcade/still/activity.svg
+          git add -- arcade/activity.svg arcade/still/activity.svg arcade/snake.svg arcade/still/snake.svg
           if git diff --cached --quiet; then
             echo "Calendar already current"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "Refresh contribution city"
+          git commit -m "Refresh contribution city and snake"
           git push origin HEAD:main

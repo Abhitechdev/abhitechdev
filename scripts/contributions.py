@@ -6,6 +6,8 @@ from time import sleep
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
+from snake import render_snake
+
 ROOT = Path(__file__).resolve().parents[1]
 URL = 'https://github.com/users/Abhitechdev/contributions'
 COLORS = [
@@ -120,5 +122,8 @@ if __name__ == '__main__':
     days = fetch()
     print(f'Loaded {len(days)} public calendar cells, {min(days)} through {max(days)}')
     moving, still = render(days, True), render(days, False)
+    snake, resting = render_snake(days, True), render_snake(days, False)
     (ROOT / 'arcade/activity.svg').write_bytes(moving.encode())
     (ROOT / 'arcade/still/activity.svg').write_bytes(still.encode())
+    (ROOT / 'arcade/snake.svg').write_bytes(snake.encode())
+    (ROOT / 'arcade/still/snake.svg').write_bytes(resting.encode())
