@@ -46,7 +46,7 @@
 
 <h2 align="center">Contributions</h2>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./arcade/still/activity.svg"><img width="100%" src="./arcade/activity.svg" alt="3D snapshot of daily contribution levels on my public GitHub calendar, December 2025 to December 2026."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./arcade/still/activity.svg"><img width="100%" src="./arcade/activity.svg" alt="Animated 3D map of my public GitHub contribution levels, refreshed daily with GitHub Actions."></picture>
 
 <h2 align="center">Contact</h2>
 
