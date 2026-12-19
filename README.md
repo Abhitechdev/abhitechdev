@@ -1,33 +1,55 @@
-<a href="https://abhishek-p-dev.vercel.app/"><img src="./assets/abhishek.svg" width="100%" alt="Abhishek P · AI and full-stack developer. I build AI apps, test APIs and make 3D games."></a>
+<a href="https://abhishek-p-dev.vercel.app/"><img width="100%" src="./arcade/intro.svg" alt="Abhishek P · @Abhitechdev · AI apps, developer tools and 3D games. Open portfolio."></a>
+
+<p align="center"><a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#contact">Contact</a></p>
+
+<h2 align="center">About me</h2>
+
+<img width="100%" src="./arcade/player.svg" alt="Abhishek P · M.Tech in Computer Science, JNTUA College of Engineering Anantapur · Kurnool, India">
+
+<h2 align="center">Skills</h2>
+
+<img width="100%" src="./arcade/skills.svg" alt="Skill tree. Python, TensorFlow, Transformers, SHAP, MySQL, TypeScript, React, Next.js, FastAPI, Flask, Git, GitHub, GitHub Actions, Supabase and Vercel.">
+
+<details>
+<summary>View skills as text</summary>
+
+- **Programming** · Python, JavaScript, TypeScript
+- **AI and ML** · TensorFlow, Transformers, NLP, LLM integration, SHAP
+- **Frontend** · React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend** · FastAPI, Flask, REST APIs
+- **Databases** · MySQL, Supabase
+- **Tools** · Git, GitHub, GitHub Actions, Vercel
+
+</details>
+
+<h2 align="center">Projects</h2>
 
 <p align="center">
-  <a href="https://abhishek-p-dev.vercel.app/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/p-abhishek-15999b250/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="mailto:abhishek012098@gmail.com"><b>Email</b></a>
+<a href="https://payloadproof.vercel.app/workspace/"><img width="400" src="./arcade/world1.svg" alt="Try PayloadProof, an API contract checker"></a>
+<a href="https://www.meetmindai.co.in/meeting/new"><img width="400" src="./arcade/world2.svg" alt="Try a sample meeting in MeetMind AI"></a>
+<br>
+<a href="https://abhishek-p-dev.vercel.app/#news"><img width="400" src="./arcade/world3.svg" alt="Read my M.Tech fake news detection study"></a>
+<a href="https://abhitechdev.github.io/abhi-mart/"><img width="400" src="./arcade/world4.svg" alt="Play Abhimart, a 3D supermarket game published on GamePix"></a>
 </p>
 
-## Selected projects
+<p align="center"><b>Source code</b><br>
+<a href="https://github.com/Abhitechdev/PayloadProof">PayloadProof</a> ·
+<a href="https://github.com/Abhitechdev/MeetMindAi">MeetMind AI</a> ·
+<a href="https://github.com/Abhitechdev/mtech-fake-news-detection">Fake News Detection</a> ·
+<a href="https://github.com/Abhitechdev/abhi-mart">Abhimart</a></p>
 
-<img align="left" src="./assets/proof.svg" width="48" alt="">
+<h2 align="center">Milestones</h2>
 
-**[PayloadProof](https://github.com/Abhitechdev/PayloadProof)** · [Try it](https://payloadproof.vercel.app/workspace/) · [Benchmark](https://github.com/Abhitechdev/PayloadProof/blob/master/docs/benchmark-methodology.md)  
-Shows which JSON inputs break after an API change.
+<img width="100%" src="./arcade/wins.svg" alt="PayloadProof detected 100 of 100 expected breaks in its benchmark. My classifier correctly classified 784 of 800 test articles. I published Abhimart on GamePix.">
 
-<img align="left" src="./assets/meet.svg" width="48" alt="">
+<p align="center"><a href="https://github.com/Abhitechdev/PayloadProof/blob/master/docs/benchmark-methodology.md">Benchmark</a> · <a href="https://abhishek-p-dev.vercel.app/#news">Research results</a></p>
 
-**[MeetMind AI](https://github.com/Abhitechdev/MeetMindAi)** · [Sample](https://www.meetmindai.co.in/meeting/new)  
-Turns recordings into transcripts and assigned tasks.
+<h2 align="center">Contributions</h2>
 
-<img align="left" src="./assets/news.svg" width="48" alt="">
+<img width="100%" src="./arcade/activity.svg" alt="3D snapshot of daily contribution levels on my public GitHub calendar, December 2025 to December 2026.">
 
-**[Fake News Detection](https://github.com/Abhitechdev/mtech-fake-news-detection)** · [Study notes](https://abhishek-p-dev.vercel.app/#news)  
-My M.Tech model correctly classified 784 of 800 test articles.
+<h2 align="center">Contact</h2>
 
-<img align="left" src="./assets/mart.svg" width="48" alt="">
+<a href="mailto:abhishek012098@gmail.com"><img width="100%" src="./arcade/contact.svg" alt="Email Abhishek P · Open to AI operations and product support roles"></a>
 
-**[Abhimart](https://github.com/Abhitechdev/abhi-mart)** · [Play in browser](https://abhitechdev.github.io/abhi-mart/)  
-A 3D supermarket game I published on GamePix.
-
----
-
-`Python` `TypeScript` `TensorFlow` `FastAPI` `Next.js` `Supabase` `GitHub Actions`
+<p align="center"><a href="mailto:abhishek012098@gmail.com"><b>Email</b></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/p-abhishek-15999b250/"><b>LinkedIn</b></a> &nbsp; · &nbsp; <a href="https://abhishek-p-dev.vercel.app/"><b>Portfolio</b></a></p>
