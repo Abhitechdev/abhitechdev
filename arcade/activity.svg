@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 380" width="1080" height="380" font-family="Consolas,monospace" role="img" aria-labelledby="title">
-<title id="title">GitHub contributions · 2025-12-14 to 2026-12-19</title>
+<title id="title">GitHub contributions · 2025-12-21 to 2026-12-20</title>
 <rect width="1080" height="380" rx="22" fill="#10111c"/>
 <text x="38" y="51" font-size="28" fill="#fff6e5" font-weight="bold">CONTRIBUTIONS</text>
-<text x="1042" y="51" text-anchor="end" font-size="24" fill="#80eed5">2025-12-14 / 2026-12-19</text>
+<text x="1042" y="51" text-anchor="end" font-size="24" fill="#80eed5">2025-12-21 / 2026-12-20</text>
 <style>
 @keyframes grow { 0%,100% { transform:scaleY(1) } 5% { transform:scaleY(.18) } 14% { transform:scaleY(1) } }
 @keyframes lift { 0%,100% { transform:translateY(var(--peak)) } 5% { transform:translateY(var(--low)) } 14% { transform:translateY(var(--peak)) } }
@@ -128,10 +128,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(103.0 220.7)" style="--delay:0.038s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(103.0 220.7)" style="--delay:0.038s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(87.0 232.7)" style="--delay:0.094s;--peak:-4px;--low:-0.72px">
@@ -170,10 +170,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(120.0 222.6)" style="--delay:0.127s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(120.0 222.6)" style="--delay:0.127s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(104.0 234.6)" style="--delay:0.183s;--peak:-4px;--low:-0.72px">
@@ -200,10 +200,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(169.0 200.4)" style="--delay:0.104s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(169.0 200.4)" style="--delay:0.104s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(153.0 212.4)" style="--delay:0.160s;--peak:-4px;--low:-0.72px">
@@ -212,10 +212,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(137.0 224.4)" style="--delay:0.216s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(137.0 224.4)" style="--delay:0.216s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(121.0 236.4)" style="--delay:0.272s;--peak:-4px;--low:-0.72px">
@@ -242,10 +242,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(186.0 202.3)" style="--delay:0.193s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(186.0 202.3)" style="--delay:0.193s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(170.0 214.3)" style="--delay:0.249s;--peak:-4px;--low:-0.72px">
@@ -452,10 +452,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(271.0 211.6)" style="--delay:0.638s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(271.0 211.6)" style="--delay:0.638s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(255.0 223.6)" style="--delay:0.694s;--peak:-4px;--low:-0.72px">
@@ -494,10 +494,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(288.0 213.5)" style="--delay:0.727s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(288.0 213.5)" style="--delay:0.727s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(272.0 225.5)" style="--delay:0.783s;--peak:-4px;--low:-0.72px">
@@ -980,10 +980,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(540.0 199.8)" style="--delay:1.627s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(540.0 199.8)" style="--delay:1.627s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(524.0 211.8)" style="--delay:1.683s;--peak:-4px;--low:-0.72px">
@@ -1028,10 +1028,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(541.0 213.6)" style="--delay:1.772s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(541.0 213.6)" style="--delay:1.772s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(525.0 225.6)" style="--delay:1.828s;--peak:-4px;--low:-0.72px">
@@ -1064,16 +1064,16 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(574.0 203.5)" style="--delay:1.805s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(574.0 203.5)" style="--delay:1.805s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(558.0 215.5)" style="--delay:1.861s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(558.0 215.5)" style="--delay:1.861s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(542.0 227.5)" style="--delay:1.917s;--peak:-4px;--low:-0.72px">
@@ -1130,10 +1130,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(527.0 253.4)" style="--delay:2.118s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(527.0 253.4)" style="--delay:2.118s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(511.0 265.4)" style="--delay:2.174s;--peak:-4px;--low:-0.72px">
@@ -1142,16 +1142,16 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(495.0 277.4)" style="--delay:2.230s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(495.0 277.4)" style="--delay:2.230s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(608.0 207.2)" style="--delay:1.983s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(608.0 207.2)" style="--delay:1.983s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(592.0 219.2)" style="--delay:2.039s;--peak:-4px;--low:-0.72px">
@@ -1160,10 +1160,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(576.0 231.2)" style="--delay:2.095s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(576.0 231.2)" style="--delay:2.095s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(560.0 243.2)" style="--delay:2.151s;--peak:-4px;--low:-0.72px">
@@ -1172,10 +1172,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(544.0 255.2)" style="--delay:2.207s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(544.0 255.2)" style="--delay:2.207s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(528.0 267.2)" style="--delay:2.263s;--peak:-4px;--low:-0.72px">
@@ -1184,58 +1184,58 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(512.0 279.2)" style="--delay:2.319s;--peak:-30px;--low:-5.40px">
+<g transform="translate(512.0 279.2)" style="--delay:2.319s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(625.0 209.1)" style="--delay:2.072s;--peak:-30px;--low:-5.40px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
 <g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(625.0 209.1)" style="--delay:2.072s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(609.0 221.1)" style="--delay:2.128s;--peak:-51px;--low:-9.18px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
+<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(609.0 221.1)" style="--delay:2.128s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(593.0 233.1)" style="--delay:2.184s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(577.0 245.1)" style="--delay:2.240s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(561.0 257.1)" style="--delay:2.296s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(545.0 269.1)" style="--delay:2.352s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(529.0 281.1)" style="--delay:2.408s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(642.0 210.9)" style="--delay:2.161s;--peak:-30px;--low:-5.40px">
+<g transform="translate(593.0 233.1)" style="--delay:2.184s;--peak:-30px;--low:-5.40px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
 <g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(577.0 245.1)" style="--delay:2.240s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(561.0 257.1)" style="--delay:2.296s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(545.0 269.1)" style="--delay:2.352s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(529.0 281.1)" style="--delay:2.408s;--peak:-78px;--low:-14.04px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-78H-15Z" fill="#229480"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-78H0Z" fill="#44cba9"/></g>
+<g class="roof" transform="translate(0 -78)"><path d="M0 0l15-11-15-2-15 11Z" fill="#8bffdd"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(642.0 210.9)" style="--delay:2.161s;--peak:-51px;--low:-9.18px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
+<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(626.0 222.9)" style="--delay:2.217s;--peak:-51px;--low:-9.18px">
@@ -1244,16 +1244,16 @@
 <g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(610.0 234.9)" style="--delay:2.273s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(610.0 234.9)" style="--delay:2.273s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(594.0 246.9)" style="--delay:2.329s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(594.0 246.9)" style="--delay:2.329s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(578.0 258.9)" style="--delay:2.385s;--peak:-16px;--low:-2.88px">
@@ -1268,22 +1268,22 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(546.0 282.9)" style="--delay:2.497s;--peak:-78px;--low:-14.04px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-78H-15Z" fill="#229480"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-78H0Z" fill="#44cba9"/></g>
-<g class="roof" transform="translate(0 -78)"><path d="M0 0l15-11-15-2-15 11Z" fill="#8bffdd"/>
+<g transform="translate(546.0 282.9)" style="--delay:2.497s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(659.0 212.8)" style="--delay:2.250s;--peak:-51px;--low:-9.18px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
-<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
+<g transform="translate(659.0 212.8)" style="--delay:2.250s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(643.0 224.8)" style="--delay:2.306s;--peak:-51px;--low:-9.18px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
-<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
+<g transform="translate(643.0 224.8)" style="--delay:2.306s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(627.0 236.8)" style="--delay:2.362s;--peak:-16px;--low:-2.88px">
@@ -1304,10 +1304,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(579.0 272.8)" style="--delay:2.530s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(579.0 272.8)" style="--delay:2.530s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(563.0 284.8)" style="--delay:2.586s;--peak:-16px;--low:-2.88px">
@@ -1346,10 +1346,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(596.0 274.7)" style="--delay:2.619s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(596.0 274.7)" style="--delay:2.619s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(580.0 286.7)" style="--delay:2.675s;--peak:-16px;--low:-2.88px">
@@ -1370,34 +1370,34 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(661.0 240.5)" style="--delay:2.540s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(661.0 240.5)" style="--delay:2.540s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(645.0 252.5)" style="--delay:2.596s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(645.0 252.5)" style="--delay:2.596s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(629.0 264.5)" style="--delay:2.652s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(629.0 264.5)" style="--delay:2.652s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(613.0 276.5)" style="--delay:2.708s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(613.0 276.5)" style="--delay:2.708s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(597.0 288.5)" style="--delay:2.764s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(597.0 288.5)" style="--delay:2.764s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(710.0 218.4)" style="--delay:2.517s;--peak:-16px;--low:-2.88px">
@@ -1406,34 +1406,34 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(694.0 230.4)" style="--delay:2.573s;--peak:-16px;--low:-2.88px">
+<g transform="translate(694.0 230.4)" style="--delay:2.573s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(678.0 242.4)" style="--delay:2.629s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(662.0 254.4)" style="--delay:2.685s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(646.0 266.4)" style="--delay:2.741s;--peak:-16px;--low:-2.88px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(678.0 242.4)" style="--delay:2.629s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(662.0 254.4)" style="--delay:2.685s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(646.0 266.4)" style="--delay:2.741s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(630.0 278.4)" style="--delay:2.797s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(630.0 278.4)" style="--delay:2.797s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(614.0 290.4)" style="--delay:2.853s;--peak:-4px;--low:-0.72px">
@@ -1442,10 +1442,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(727.0 220.2)" style="--delay:2.606s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(727.0 220.2)" style="--delay:2.606s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(711.0 232.2)" style="--delay:2.662s;--peak:-4px;--low:-0.72px">
@@ -1460,10 +1460,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(679.0 256.2)" style="--delay:2.774s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(679.0 256.2)" style="--delay:2.774s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(663.0 268.2)" style="--delay:2.830s;--peak:-16px;--low:-2.88px">
@@ -1472,10 +1472,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(647.0 280.2)" style="--delay:2.886s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(647.0 280.2)" style="--delay:2.886s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(631.0 292.2)" style="--delay:2.942s;--peak:-4px;--low:-0.72px">
@@ -1508,16 +1508,16 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(680.0 270.1)" style="--delay:2.919s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(664.0 282.1)" style="--delay:2.975s;--peak:-4px;--low:-0.72px">
+<g transform="translate(680.0 270.1)" style="--delay:2.919s;--peak:-4px;--low:-0.72px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(664.0 282.1)" style="--delay:2.975s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(648.0 294.1)" style="--delay:3.031s;--peak:-4px;--low:-0.72px">
@@ -1556,10 +1556,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(681.0 284.0)" style="--delay:3.064s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(681.0 284.0)" style="--delay:3.064s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(665.0 296.0)" style="--delay:3.120s;--peak:-4px;--low:-0.72px">
@@ -1568,10 +1568,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(778.0 225.8)" style="--delay:2.873s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(778.0 225.8)" style="--delay:2.873s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(762.0 237.8)" style="--delay:2.929s;--peak:-4px;--low:-0.72px">
@@ -1586,10 +1586,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(730.0 261.8)" style="--delay:3.041s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(730.0 261.8)" style="--delay:3.041s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(714.0 273.8)" style="--delay:3.097s;--peak:-4px;--low:-0.72px">
@@ -1598,10 +1598,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(698.0 285.8)" style="--delay:3.153s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(698.0 285.8)" style="--delay:3.153s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(682.0 297.8)" style="--delay:3.209s;--peak:-4px;--low:-0.72px">
@@ -1610,10 +1610,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(795.0 227.7)" style="--delay:2.962s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(795.0 227.7)" style="--delay:2.962s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(779.0 239.7)" style="--delay:3.018s;--peak:-4px;--low:-0.72px">
@@ -1622,10 +1622,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(763.0 251.7)" style="--delay:3.074s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(763.0 251.7)" style="--delay:3.074s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(747.0 263.7)" style="--delay:3.130s;--peak:-4px;--low:-0.72px">
@@ -1634,16 +1634,16 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(731.0 275.7)" style="--delay:3.186s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(715.0 287.7)" style="--delay:3.242s;--peak:-16px;--low:-2.88px">
+<g transform="translate(731.0 275.7)" style="--delay:3.186s;--peak:-16px;--low:-2.88px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(715.0 287.7)" style="--delay:3.242s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(699.0 299.7)" style="--delay:3.298s;--peak:-4px;--low:-0.72px">
@@ -1658,16 +1658,16 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(796.0 241.5)" style="--delay:3.107s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(780.0 253.5)" style="--delay:3.163s;--peak:-16px;--low:-2.88px">
+<g transform="translate(796.0 241.5)" style="--delay:3.107s;--peak:-16px;--low:-2.88px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(780.0 253.5)" style="--delay:3.163s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(764.0 265.5)" style="--delay:3.219s;--peak:-4px;--low:-0.72px">
@@ -1676,10 +1676,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(748.0 277.5)" style="--delay:3.275s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(748.0 277.5)" style="--delay:3.275s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(732.0 289.5)" style="--delay:3.331s;--peak:-4px;--low:-0.72px">
@@ -1724,10 +1724,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(749.0 291.4)" style="--delay:3.420s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(749.0 291.4)" style="--delay:3.420s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(733.0 303.4)" style="--delay:3.476s;--peak:-4px;--low:-0.72px">
@@ -1748,10 +1748,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(814.0 257.3)" style="--delay:3.341s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(814.0 257.3)" style="--delay:3.341s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(798.0 269.3)" style="--delay:3.397s;--peak:-4px;--low:-0.72px">
@@ -1784,16 +1784,16 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(847.0 247.1)" style="--delay:3.374s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(847.0 247.1)" style="--delay:3.374s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(831.0 259.1)" style="--delay:3.430s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(831.0 259.1)" style="--delay:3.430s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(815.0 271.1)" style="--delay:3.486s;--peak:-4px;--low:-0.72px">
@@ -1808,10 +1808,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(783.0 295.1)" style="--delay:3.598s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(783.0 295.1)" style="--delay:3.598s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(767.0 307.1)" style="--delay:3.654s;--peak:-4px;--low:-0.72px">
@@ -1886,10 +1886,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(833.0 286.8)" style="--delay:3.720s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(833.0 286.8)" style="--delay:3.720s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(817.0 298.8)" style="--delay:3.776s;--peak:-4px;--low:-0.72px">
@@ -1928,10 +1928,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(850.0 288.7)" style="--delay:3.809s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(850.0 288.7)" style="--delay:3.809s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(834.0 300.7)" style="--delay:3.865s;--peak:-4px;--low:-0.72px">
@@ -2036,10 +2036,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(949.0 258.3)" style="--delay:3.908s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(949.0 258.3)" style="--delay:3.908s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(933.0 270.3)" style="--delay:3.964s;--peak:-4px;--low:-0.72px">
@@ -2078,22 +2078,22 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(966.0 260.1)" style="--delay:3.997s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(966.0 260.1)" style="--delay:3.997s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(950.0 272.1)" style="--delay:4.053s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(950.0 272.1)" style="--delay:4.053s;--peak:-51px;--low:-9.18px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
+<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(934.0 284.1)" style="--delay:4.109s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(934.0 284.1)" style="--delay:4.109s;--peak:-78px;--low:-14.04px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-78H-15Z" fill="#229480"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-78H0Z" fill="#44cba9"/></g>
+<g class="roof" transform="translate(0 -78)"><path d="M0 0l15-11-15-2-15 11Z" fill="#8bffdd"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(918.0 296.1)" style="--delay:4.165s;--peak:-4px;--low:-0.72px">
@@ -2102,40 +2102,40 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(902.0 308.1)" style="--delay:4.221s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(886.0 320.1)" style="--delay:4.277s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(999.0 250.0)" style="--delay:4.030s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(983.0 262.0)" style="--delay:4.086s;--peak:-30px;--low:-5.40px">
+<g transform="translate(902.0 308.1)" style="--delay:4.221s;--peak:-30px;--low:-5.40px">
 <g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
 <g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(967.0 274.0)" style="--delay:4.142s;--peak:-51px;--low:-9.18px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-51H-15Z" fill="#21719b"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-51H0Z" fill="#2ea7bf"/></g>
-<g class="roof" transform="translate(0 -51)"><path d="M0 0l15-11-15-2-15 11Z" fill="#53d6e7"/>
+<g transform="translate(886.0 320.1)" style="--delay:4.277s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(951.0 286.0)" style="--delay:4.198s;--peak:-78px;--low:-14.04px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-78H-15Z" fill="#229480"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-78H0Z" fill="#44cba9"/></g>
-<g class="roof" transform="translate(0 -78)"><path d="M0 0l15-11-15-2-15 11Z" fill="#8bffdd"/>
+<g transform="translate(999.0 250.0)" style="--delay:4.030s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(983.0 262.0)" style="--delay:4.086s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(967.0 274.0)" style="--delay:4.142s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
+</g></g>
+<g transform="translate(951.0 286.0)" style="--delay:4.198s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(935.0 298.0)" style="--delay:4.254s;--peak:-4px;--low:-0.72px">
@@ -2144,10 +2144,10 @@
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(919.0 310.0)" style="--delay:4.310s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
+<g transform="translate(919.0 310.0)" style="--delay:4.310s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(903.0 322.0)" style="--delay:4.366s;--peak:-16px;--low:-2.88px">
@@ -2156,10 +2156,10 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(1016.0 251.9)" style="--delay:4.119s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
+<g transform="translate(1016.0 251.9)" style="--delay:4.119s;--peak:-4px;--low:-0.72px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
+<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(1000.0 263.9)" style="--delay:4.175s;--peak:-16px;--low:-2.88px">
@@ -2168,22 +2168,22 @@
 <g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(984.0 275.9)" style="--delay:4.231s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(984.0 275.9)" style="--delay:4.231s;--peak:-30px;--low:-5.40px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
+<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(968.0 287.9)" style="--delay:4.287s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(968.0 287.9)" style="--delay:4.287s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
-<g transform="translate(952.0 299.9)" style="--delay:4.343s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
+<g transform="translate(952.0 299.9)" style="--delay:4.343s;--peak:-16px;--low:-2.88px">
+<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
+<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
+<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <g transform="translate(936.0 311.9)" style="--delay:4.399s;--peak:-4px;--low:-0.72px">
@@ -2202,42 +2202,6 @@
 <g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
 <g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
 <g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(1017.0 265.7)" style="--delay:4.264s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(1001.0 277.7)" style="--delay:4.320s;--peak:-30px;--low:-5.40px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-30H-15Z" fill="#334d95"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-30H0Z" fill="#4372c9"/></g>
-<g class="roof" transform="translate(0 -30)"><path d="M0 0l15-11-15-2-15 11Z" fill="#5b9fff"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(985.0 289.7)" style="--delay:4.376s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(969.0 301.7)" style="--delay:4.432s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(953.0 313.7)" style="--delay:4.488s;--peak:-4px;--low:-0.72px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path d="M-15 0H0V-4H-15Z" fill="#171e35"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path d="M0 0H15V-4H0Z" fill="#1d2540"/></g>
-<g transform="translate(0 -4)"><path d="M0 0l15-11-15-2-15 11Z" fill="#252c48"/>
-<path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
-</g></g>
-<g transform="translate(937.0 325.7)" style="--delay:4.544s;--peak:-16px;--low:-2.88px">
-<g transform="matrix(1 .13333 0 1 0 0)"><path class="wall" d="M-15 0H0V-16H-15Z" fill="#293866"/></g>
-<g transform="matrix(1 -.73333 0 1 0 0)"><path class="wall" d="M0 0H15V-16H0Z" fill="#374e99"/></g>
-<g class="roof" transform="translate(0 -16)"><path d="M0 0l15-11-15-2-15 11Z" fill="#4f6ec4"/>
 <path class="shine" d="M0 0l15-11-15-2-15 11Z" fill="#fff"/>
 </g></g>
 <text x="38" y="344" font-size="19" fill="#c5c8dc">LESS</text>
