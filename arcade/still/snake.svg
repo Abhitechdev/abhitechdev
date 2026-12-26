@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="206" viewBox="0 0 1100 206" role="img" aria-labelledby="title">
-<title id="title">Contribution snake · 2025-12-21 to 2026-12-25</title>
+<title id="title">Contribution snake · 2025-12-21 to 2026-12-26</title>
 <rect width="100%" height="100%" rx="20" fill="#10111c"/>
 <defs><clipPath id="field"><rect width="1060" height="140"/></clipPath></defs>
 <g transform="translate(20 19)"><rect y="159" width="1060" height="10" rx="3" fill="#261b3b"/>
@@ -451,6 +451,8 @@
 <rect x="1042" y="82" width="16" height="16" rx="3" fill="#30204c"/>
 <rect x="1042" y="82" width="16" height="16" rx="3" fill="#593080"/>
 <rect x="1042" y="102" width="16" height="16" rx="3" fill="#30204c"/>
+<rect x="1042" y="102" width="16" height="16" rx="3" fill="#593080"/>
+<rect x="1042" y="122" width="16" height="16" rx="3" fill="#30204c"/>
 <g clip-path="url(#field)">
 <g transform="translate(1050 90)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="4" fill="#804497"/>
 </g>
